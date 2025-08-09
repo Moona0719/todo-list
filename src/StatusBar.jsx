@@ -9,7 +9,7 @@ function Badge({ count, content }) {
 
 function StatusBar({ pendingCount, completeCount, totalCount }) {
   return (
-    <div className="flex flex-row rounded bg-gray-400 dark:bg-gray-800">
+    <div className="flex flex-row justify-between p-4 rounded-lg bg-gradient-to-r from-gray-100 to-gray-200 dark:from-gray-700 dark:to-gray-800 border border-gray-300 dark:border-gray-600">
       <Badge count={pendingCount} content={"pending"} />
       <Badge count={completeCount} content={"complete"} />
       <Badge count={totalCount} content={"total"} />
